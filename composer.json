@@ -1,0 +1,57 @@
+{
+    "name": "webzillacreators/kenyasms-php",
+    "description": "Official PHP & Laravel SDK for KenyaSMS — Bulk SMS, 24/7 OTP verification, WhatsApp Business API & phone lookup across Safaricom, Airtel Kenya, and Telkom Kenya.",
+    "type": "library",
+    "license": "Apache-2.0",
+    "homepage": "https://kenyasms.com/api-documentation",
+    "keywords": [
+        "kenyasms",
+        "bulk-sms-kenya",
+        "kenya-sms-api",
+        "safaricom-sms",
+        "airtel-kenya",
+        "telkom-kenya",
+        "mpesa-sms",
+        "otp-sms-kenya",
+        "laravel-sms",
+        "sms-gateway-kenya"
+    ],
+    "authors": [
+        {
+            "name": "Webzilla Creators",
+            "email": "webzillacreators@gmail.com",
+            "homepage": "https://kenyasms.com"
+        }
+    ],
+    "support": {
+        "docs": "https://kenyasms.com/api-documentation",
+        "issues": "https://github.com/sylumx/kenyasms-php/issues",
+        "source": "https://github.com/sylumx/kenyasms-php"
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "KenyaSms\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "KenyaSms\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "KenyaSms\\Laravel\\KenyaSmsServiceProvider"
+            ],
+            "aliases": {
+                "KenyaSms": "KenyaSms\\Laravel\\Facades\\KenyaSms"
+            }
+        }
+    },
+    "minimum-stability": "stable"
+}
